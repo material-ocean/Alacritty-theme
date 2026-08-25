@@ -3,7 +3,10 @@
 ### Installation
 #### .toml Configs (>= 0.13.0) 
 - clone or download this repo
-- `cp Alacritty-theme/material_ocean.toml ~/.config/alacritty/material_ocean.toml`
+- copy color file to alacritty config directory: 
+```bash
+cp Alacritty-theme/material_ocean.toml ~/.config/alacritty/material_ocean.toml
+```
 - import the theme to alacritty.toml via:  
 ```bash
 [general]
@@ -14,7 +17,10 @@ import = [
 
 #### .yml Configs [(> 0.13.0)](https://alacritty.org/changelog_0_13_0.html?utm_source=chatgpt.com)
 - clone or download this repo
-- `cp Alacritty-theme/material_ocean.yml ~/.config/alacritty/material_ocean.yml`
+- copy color file to alacritty config directory: 
+```bash
+cp Alacritty-theme/material_ocean.yml ~/.config/alacritty/material_ocean.yml
+```
 - import the theme to alacritty.yml via: 
 ```bash
 import: ~/.config/alacritty/material_ocean.yml
