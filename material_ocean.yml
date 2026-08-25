@@ -14,6 +14,15 @@ colors:
     magenta:    '0xB48EAD'
     cyan:       '0x88C0D0'
     white:      '0xE5E9F0'
+  bright:
+    black:      '0x404c66'
+    red:        '0xce5a65'
+    green:      '0xabcd90'
+    yellow:     '0xfedd8e'
+    blue:       '0x81a8cf'
+    magenta:    '0xbf91b8'
+    cyan:       '0x8bcfe4'
+    white:      '0xfdfffe'
 
 font:
   size: 8.5
