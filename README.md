@@ -12,7 +12,7 @@ import = [
 ]
 ```
 
-### .yml Configs [(> 0.13.0)](https://alacritty.org/changelog_0_13_0.html?utm_source=chatgpt.com)
+#### .yml Configs [(> 0.13.0)](https://alacritty.org/changelog_0_13_0.html?utm_source=chatgpt.com)
 - clone or download this repo
 - `cp Alacritty-theme/material_ocean.yml ~/.config/alacritty/material_ocean.yml`
 - import the theme to alacritty.yml via: 
